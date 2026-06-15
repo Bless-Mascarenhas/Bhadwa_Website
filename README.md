@@ -16,7 +16,7 @@ A cyberpunk-themed **Streamlit web application** for analyzing Indian startup fu
 
 1. **Clone or navigate to the project directory:**
    ```bash
-   cd path/to/CCP_PROJECT
+   cd path/to/Startup_Funding_Analysis
    ```
 
 2. **Install dependencies:**
