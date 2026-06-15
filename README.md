@@ -16,7 +16,7 @@ A cyberpunk-themed **Streamlit web application** for analyzing Indian startup fu
 
 1. **Clone or navigate to the project directory:**
    ```bash
-   cd path/to/Bhadwa_Website
+   cd path/to/CCP_PROJECT
    ```
 
 2. **Install dependencies:**
